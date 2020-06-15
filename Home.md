@@ -5,7 +5,7 @@
 * Assessed potential OS issues regarding the transfer of code.
 * Discussed how we wanted to approach the core code, and finalised that all members would attempt the core and continue with the most efficient version.
 ### 10/06/2020
-* All completed our own attempt at core. Showed and talked through each of our codes and chose which to continue with.
+* All completed our own attempt at core. Showed and presented through each of our codes and chose which to continue with.
 * Issues with current version analysed and addressed.
 ### 
 ---
