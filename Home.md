@@ -34,12 +34,16 @@
 ---
 ## Completion Code Completed
 ### 14/06/2020
-<br></br>
+* Robot chooses to go left when the line splits into different paths.
+* Robot sees flag in its view but then turns around and goes back.
+* Robot doesn't stay on the line if it can follow the line and cut a corner if possible. 
 <br></br>
 ## Challenge Draft Completed
-<br></br>
+### 17/06/2020
+* Robot follows left red wall and makes it about half way through the maze.
+* The robot fails at its first left turn where it either turns to slowly as sees the red wall ahead and goes into it, or turns the about the right speed but just stops.
 <br></br>
 ## Challenge Code Completed
-### 18-19/06/2020
+### 19/06/2020
 <br></br>
 <br></br>
