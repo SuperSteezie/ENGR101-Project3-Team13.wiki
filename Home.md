@@ -44,6 +44,6 @@
 * The robot fails at its first left turn where it either turns to slowly as sees the red wall ahead and goes into it, or turns the about the right speed but just stops.
 <br></br>
 ## Challenge Code Completed
-### 19/06/2020
-<br></br>
+### 18/06/2020
+* Robot successfully makes it to the flag by following the left red wall.
 <br></br>
