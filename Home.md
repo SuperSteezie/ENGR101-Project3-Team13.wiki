@@ -1,4 +1,4 @@
-# Project Milestones
+# Project Logs
 ## Meetings
 ### 05/06/2020
 * Finalised and edited the project plan.
