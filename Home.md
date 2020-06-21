@@ -41,7 +41,7 @@
 ---
 ## Challenge Draft Completed
 ### 17/06/2020
-* Robot follows left red wall and makes it about half way through the maze.
+* Robot follows left red wall and makes it about halfway through the maze.
 * The robot fails at its first left turn where it either turns to slowly as sees the red wall ahead and goes into it, or turns the about the right speed but just stops.
 <br></br>
 ---
