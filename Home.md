@@ -7,6 +7,7 @@
 ### 10/06/2020
 * All completed our own attempt at core. Showed and presented through each of our codes and chose which to continue with.
 * Issues with current version analysed and addressed.
+* Approach for completion code discussed.
 ### 16/06/2020
 * Discussed ideas for the challenge code.
 * 
